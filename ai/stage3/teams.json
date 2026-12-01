@@ -1,0 +1,622 @@
+[
+ {
+  "rank": 1,
+  "mega": "Charizard-Mega-Y",
+  "set": 25,
+  "mu": 0.5259562841530054,
+  "team_val": 0.7116700495315545,
+  "team": [
+   18,
+   46,
+   42,
+   43,
+   2
+  ],
+  "team_desc": [
+   "ウルガモス(Focus Sash) +9.0",
+   "ギルガルド(Leftovers) +8.5",
+   "カバルドン(Rocky Helmet) +5.4",
+   "ヒスイダイケンキ(Black Glasses) +2.3",
+   "エースバーン(Wide Lens) +2.2"
+  ],
+  "top_units": [
+   "ウルガモス(Focus Sash) +9.0",
+   "ギルガルド(Leftovers) +8.5",
+   "ブリジュラス(Choice Scarf) +8.1",
+   "ギルガルド(Focus Sash) +7.1",
+   "ゲッコウガ(Focus Sash) +5.5",
+   "アシレーヌ(Choice Scarf) +5.4",
+   "カバルドン(Rocky Helmet) +5.4",
+   "ガブリアス(Choice Scarf) +4.7"
+  ]
+ },
+ {
+  "rank": 2,
+  "mega": "Floette-Mega",
+  "set": 45,
+  "mu": 0.4913153786104606,
+  "team_val": 0.7029845257217681,
+  "team": [
+   3,
+   29,
+   58,
+   2,
+   28
+  ],
+  "team_desc": [
+   "ゲッコウガ(Focus Sash) +10.8",
+   "ヒスイヌメルゴン(Shuca Berry) +9.9",
+   "ウルガモス(Sitrus Berry) +5.9",
+   "エースバーン(Wide Lens) +4.5",
+   "ウォッシュロトム(Leftovers) +3.7"
+  ],
+  "top_units": [
+   "ゲッコウガ(Focus Sash) +10.8",
+   "ヒスイヌメルゴン(Shuca Berry) +9.9",
+   "ギルガルド(Focus Sash) +8.7",
+   "アシレーヌ(Focus Sash) +8.2",
+   "イダイトウ(Mystic Water) +7.7",
+   "イダイトウ(Choice Scarf) +7.5",
+   "ヒートロトム(Rocky Helmet) +6.6",
+   "イダイトウ(Life Orb) +6.4"
+  ]
+ },
+ {
+  "rank": 3,
+  "mega": "Baxcalibur-Mega",
+  "set": 12,
+  "mu": 0.4816780136163396,
+  "team_val": 0.679772257908383,
+  "team": [
+   3,
+   46,
+   12,
+   49,
+   37
+  ],
+  "team_desc": [
+   "ゲッコウガ(Focus Sash) +10.8",
+   "ギルガルド(Leftovers) +7.7",
+   "イダイトウ(Mystic Water) +5.2",
+   "アシレーヌ(Chesto Berry) +4.2",
+   "ブリジュラス(Air Balloon) +4.1"
+  ],
+  "top_units": [
+   "ゲッコウガ(Focus Sash) +10.8",
+   "イダイトウ(Choice Scarf) +9.2",
+   "ブリジュラス(Choice Scarf) +8.4",
+   "ウルガモス(Sitrus Berry) +8.2",
+   "アシレーヌ(Choice Scarf) +7.8",
+   "ギルガルド(Leftovers) +7.7",
+   "ウルガモス(Focus Sash) +7.6",
+   "ミミッキュ(Scope Lens) +6.3"
+  ]
+ },
+ {
+  "rank": 4,
+  "mega": "Golisopod-Mega",
+  "set": 61,
+  "mu": 0.522248243559719,
+  "team_val": 0.7174341087466801,
+  "team": [
+   19,
+   63,
+   29,
+   44,
+   20
+  ],
+  "team_desc": [
+   "ブリジュラス(Choice Scarf) +7.6",
+   "アシレーヌ(Focus Sash) +6.4",
+   "ヒスイヌメルゴン(Shuca Berry) +5.9",
+   "ドヒドイデ(Leftovers) +4.7",
+   "ミミッキュ(Scope Lens) +3.5"
+  ],
+  "top_units": [
+   "ウルガモス(Focus Sash) +8.6",
+   "アシレーヌ(Choice Scarf) +8.6",
+   "ブリジュラス(Choice Scarf) +7.6",
+   "イダイトウ(Life Orb) +6.5",
+   "スコヴィラン(Leftovers) +6.5",
+   "アシレーヌ(Focus Sash) +6.4",
+   "ギルガルド(Focus Sash) +6.1",
+   "ヒスイヌメルゴン(Shuca Berry) +5.9"
+  ]
+ },
+ {
+  "rank": 5,
+  "mega": "Scovillain-Mega",
+  "set": 108,
+  "mu": 0.47854141656662663,
+  "team_val": 0.7064454026474251,
+  "team": [
+   68,
+   36,
+   18,
+   44,
+   14
+  ],
+  "team_desc": [
+   "アシレーヌ(Choice Scarf) +7.2",
+   "イダイトウ(Life Orb) +6.7",
+   "ウルガモス(Focus Sash) +6.0",
+   "ドヒドイデ(Leftovers) +5.7",
+   "ブリジュラス(Sitrus Berry) +1.7"
+  ],
+  "top_units": [
+   "ブリジュラス(Choice Scarf) +9.5",
+   "ゲッコウガ(Focus Sash) +8.2",
+   "アシレーヌ(Choice Scarf) +7.2",
+   "ギルガルド(Leftovers) +7.0",
+   "イダイトウ(Mystic Water) +7.0",
+   "イダイトウ(Life Orb) +6.7",
+   "ウルガモス(Focus Sash) +6.0",
+   "ドヒドイデ(Leftovers) +5.7"
+  ]
+ },
+ {
+  "rank": 6,
+  "mega": "Venusaur-Mega",
+  "set": 124,
+  "mu": 0.498536299765808,
+  "team_val": 0.7165024378865501,
+  "team": [
+   3,
+   20,
+   12,
+   7,
+   37
+  ],
+  "team_desc": [
+   "ゲッコウガ(Focus Sash) +11.0",
+   "ミミッキュ(Scope Lens) +6.4",
+   "イダイトウ(Mystic Water) +6.3",
+   "アシレーヌ(Leftovers) +5.4",
+   "ブリジュラス(Air Balloon) +4.6"
+  ],
+  "top_units": [
+   "ゲッコウガ(Focus Sash) +11.0",
+   "ブリジュラス(Choice Scarf) +9.2",
+   "イダイトウ(Choice Scarf) +8.8",
+   "ヒートロトム(Rocky Helmet) +7.1",
+   "アシレーヌ(Focus Sash) +6.7",
+   "ミミッキュ(Scope Lens) +6.4",
+   "サザンドラ(Choice Scarf) +6.4",
+   "イダイトウ(Mystic Water) +6.3"
+  ]
+ },
+ {
+  "rank": 7,
+  "mega": "Gyarados-Mega",
+  "set": 66,
+  "mu": 0.5049638989169675,
+  "team_val": 0.7231929263276007,
+  "team": [
+   38,
+   20,
+   65,
+   2,
+   29
+  ],
+  "team_desc": [
+   "イダイトウ(Choice Scarf) +9.5",
+   "ミミッキュ(Scope Lens) +8.7",
+   "ギルガルド(Focus Sash) +8.4",
+   "エースバーン(Wide Lens) +6.8",
+   "ヒスイヌメルゴン(Shuca Berry) +5.1"
+  ],
+  "top_units": [
+   "ギルガルド(Leftovers) +12.5",
+   "イダイトウ(Choice Scarf) +9.5",
+   "アシレーヌ(Focus Sash) +9.2",
+   "ミミッキュ(Scope Lens) +8.7",
+   "ウルガモス(Sitrus Berry) +8.6",
+   "ギルガルド(Focus Sash) +8.4",
+   "イダイトウ(Life Orb) +7.3",
+   "ブリジュラス(Choice Scarf) +7.1"
+  ]
+ },
+ {
+  "rank": 8,
+  "mega": "Raichu-Mega-Y",
+  "set": 98,
+  "mu": 0.46662763466042156,
+  "team_val": 0.652497949515151,
+  "team": [
+   16,
+   54,
+   36,
+   63,
+   56
+  ],
+  "team_desc": [
+   "サーフゴー(Air Balloon) +8.3",
+   "ヒートロトム(Rocky Helmet) +5.9",
+   "イダイトウ(Life Orb) +5.2",
+   "アシレーヌ(Focus Sash) +4.7",
+   "サザンドラ(Choice Scarf) +4.2"
+  ],
+  "top_units": [
+   "サーフゴー(Air Balloon) +8.3",
+   "ブリジュラス(Air Balloon) +8.1",
+   "ギルガルド(Leftovers) +6.8",
+   "アーマーガア(Leftovers) +6.4",
+   "ウォッシュロトム(Leftovers) +6.1",
+   "ヒートロトム(Rocky Helmet) +5.9",
+   "アシレーヌ(Leftovers) +5.3",
+   "ミミッキュ(Scope Lens) +5.3"
+  ]
+ },
+ {
+  "rank": 9,
+  "mega": "Salamence-Mega",
+  "set": 101,
+  "mu": 0.5059523809523809,
+  "team_val": 0.6842079293135104,
+  "team": [
+   3,
+   6,
+   44,
+   20,
+   12
+  ],
+  "team_desc": [
+   "ゲッコウガ(Focus Sash) +8.7",
+   "サーフゴー(Choice Scarf) +7.6",
+   "ドヒドイデ(Leftovers) +6.2",
+   "ミミッキュ(Scope Lens) +4.4",
+   "イダイトウ(Mystic Water) +4.3"
+  ],
+  "top_units": [
+   "ゲッコウガ(Focus Sash) +8.7",
+   "ウルガモス(Sitrus Berry) +7.8",
+   "サーフゴー(Choice Scarf) +7.6",
+   "ブリジュラス(Choice Scarf) +7.0",
+   "ドヒドイデ(Leftovers) +6.2",
+   "カバルドン(Leftovers) +5.7",
+   "イダイトウ(Choice Scarf) +5.5",
+   "エースバーン(Wide Lens) +5.4"
+  ]
+ },
+ {
+  "rank": 10,
+  "mega": "Lucario-Mega-Z",
+  "set": 76,
+  "mu": 0.49682864949258393,
+  "team_val": 0.695412342985211,
+  "team": [
+   36,
+   18,
+   19,
+   20,
+   8
+  ],
+  "team_desc": [
+   "イダイトウ(Life Orb) +8.6",
+   "ウルガモス(Focus Sash) +8.3",
+   "ブリジュラス(Choice Scarf) +6.8",
+   "ミミッキュ(Scope Lens) +6.5",
+   "カバルドン(Leftovers) +2.6"
+  ],
+  "top_units": [
+   "イダイトウ(Mystic Water) +9.0",
+   "イダイトウ(Life Orb) +8.6",
+   "ゲッコウガ(Focus Sash) +8.5",
+   "アシレーヌ(Choice Scarf) +8.3",
+   "ウルガモス(Focus Sash) +8.3",
+   "ブリジュラス(Choice Scarf) +6.8",
+   "サザンドラ(Choice Scarf) +6.8",
+   "ミミッキュ(Scope Lens) +6.5"
+  ]
+ },
+ {
+  "rank": 11,
+  "mega": "Staraptor-Mega",
+  "set": 116,
+  "mu": 0.5209309133489461,
+  "team_val": 0.7267159501335453,
+  "team": [
+   19,
+   12,
+   29,
+   16,
+   65
+  ],
+  "team_desc": [
+   "ブリジュラス(Choice Scarf) +11.0",
+   "イダイトウ(Mystic Water) +6.9",
+   "ヒスイヌメルゴン(Shuca Berry) +5.9",
+   "サーフゴー(Air Balloon) +4.7",
+   "ギルガルド(Focus Sash) +4.6"
+  ],
+  "top_units": [
+   "ブリジュラス(Choice Scarf) +11.0",
+   "ミミッキュ(Scope Lens) +8.4",
+   "イダイトウ(Mystic Water) +6.9",
+   "アーマーガア(Leftovers) +6.5",
+   "ウルガモス(Sitrus Berry) +6.3",
+   "イダイトウ(Choice Scarf) +5.9",
+   "ヒスイヌメルゴン(Shuca Berry) +5.9",
+   "カバルドン(Rocky Helmet) +5.3"
+  ]
+ },
+ {
+  "rank": 12,
+  "mega": "Greninja-Mega",
+  "set": 64,
+  "mu": 0.48067681217460956,
+  "team_val": 0.6887196817675176,
+  "team": [
+   20,
+   63,
+   58,
+   59,
+   25
+  ],
+  "team_desc": [
+   "ミミッキュ(Scope Lens) +8.2",
+   "アシレーヌ(Focus Sash) +7.9",
+   "ウルガモス(Sitrus Berry) +7.5",
+   "アーマーガア(Leftovers) +4.9",
+   "ガブリアス(Rocky Helmet) +4.9"
+  ],
+  "top_units": [
+   "ギルガルド(Leftovers) +8.8",
+   "ミミッキュ(Scope Lens) +8.2",
+   "アシレーヌ(Focus Sash) +7.9",
+   "ウルガモス(Sitrus Berry) +7.5",
+   "セグレイブ(Focus Sash) +6.1",
+   "ブリジュラス(Sitrus Berry) +5.8",
+   "ブリジュラス(Choice Scarf) +5.6",
+   "ウルガモス(Focus Sash) +5.5"
+  ]
+ },
+ {
+  "rank": 13,
+  "mega": "Starmie-Mega",
+  "set": 117,
+  "mu": 0.4942427790788447,
+  "team_val": 0.6777734476061332,
+  "team": [
+   18,
+   29,
+   22,
+   20,
+   16
+  ],
+  "team_desc": [
+   "ウルガモス(Focus Sash) +6.5",
+   "ヒスイヌメルゴン(Shuca Berry) +5.4",
+   "ガブリアス(Choice Scarf) +5.3",
+   "ミミッキュ(Scope Lens) +4.5",
+   "サーフゴー(Air Balloon) +3.1"
+  ],
+  "top_units": [
+   "ゲッコウガ(Focus Sash) +9.5",
+   "ブリジュラス(Choice Scarf) +7.6",
+   "ウルガモス(Sitrus Berry) +7.5",
+   "セグレイブ(Focus Sash) +7.2",
+   "アシレーヌ(Choice Scarf) +6.6",
+   "ウルガモス(Focus Sash) +6.5",
+   "ヒスイヌメルゴン(Shuca Berry) +5.4",
+   "ガブリアス(Choice Scarf) +5.3"
+  ]
+ },
+ {
+  "rank": 14,
+  "mega": "Pyroar-Mega",
+  "set": 94,
+  "mu": 0.4807279469164715,
+  "team_val": 0.669388695003521,
+  "team": [
+   63,
+   59,
+   29,
+   12,
+   9
+  ],
+  "team_desc": [
+   "アシレーヌ(Focus Sash) +8.0",
+   "アーマーガア(Leftovers) +7.4",
+   "ヒスイヌメルゴン(Shuca Berry) +6.3",
+   "イダイトウ(Mystic Water) +5.9",
+   "ガブリアス(Sitrus Berry) +2.5"
+  ],
+  "top_units": [
+   "アシレーヌ(Focus Sash) +8.0",
+   "ウルガモス(Focus Sash) +7.6",
+   "ギルガルド(Focus Sash) +7.4",
+   "アーマーガア(Leftovers) +7.4",
+   "ヒスイヌメルゴン(Shuca Berry) +6.3",
+   "ミミッキュ(Rocky Helmet) +6.2",
+   "イダイトウ(Mystic Water) +5.9",
+   "サーフゴー(Air Balloon) +5.9"
+  ]
+ },
+ {
+  "rank": 15,
+  "mega": "Charizard-Mega-X",
+  "set": 22,
+  "mu": 0.4909250585480094,
+  "team_val": 0.6790855393306152,
+  "team": [
+   46,
+   29,
+   11,
+   16,
+   20
+  ],
+  "team_desc": [
+   "ギルガルド(Leftovers) +5.9",
+   "ヒスイヌメルゴン(Shuca Berry) +5.8",
+   "イエッサン(Choice Scarf) +4.1",
+   "サーフゴー(Air Balloon) +3.6",
+   "ミミッキュ(Scope Lens) +3.6"
+  ],
+  "top_units": [
+   "イダイトウ(Choice Scarf) +11.3",
+   "サーフゴー(Choice Scarf) +9.3",
+   "アシレーヌ(Focus Sash) +8.3",
+   "ギルガルド(Focus Sash) +7.6",
+   "ギルガルド(Leftovers) +5.9",
+   "ヒスイヌメルゴン(Shuca Berry) +5.8",
+   "サーフゴー(Leftovers) +4.8",
+   "ウォッシュロトム(Leftovers) +4.7"
+  ]
+ },
+ {
+  "rank": 16,
+  "mega": "Lucario-Mega",
+  "set": 75,
+  "mu": 0.4649199843871975,
+  "team_val": 0.6562617203197787,
+  "team": [
+   73,
+   65,
+   68,
+   20,
+   17
+  ],
+  "team_desc": [
+   "カイリュー(Expert Belt) +7.4",
+   "ギルガルド(Focus Sash) +7.3",
+   "アシレーヌ(Choice Scarf) +4.9",
+   "ミミッキュ(Scope Lens) +4.3",
+   "ブラッキー(Leftovers) +3.6"
+  ],
+  "top_units": [
+   "アシレーヌ(Focus Sash) +7.7",
+   "カイリュー(Expert Belt) +7.4",
+   "ギルガルド(Focus Sash) +7.3",
+   "ブリジュラス(Choice Scarf) +7.0",
+   "ギルガルド(Leftovers) +6.3",
+   "アシレーヌ(Leftovers) +5.6",
+   "サーフゴー(Air Balloon) +5.5",
+   "ウルガモス(Focus Sash) +5.5"
+  ]
+ },
+ {
+  "rank": 17,
+  "mega": "Dragonite-Mega",
+  "set": 36,
+  "mu": 0.4924638263665595,
+  "team_val": 0.6988563408018853,
+  "team": [
+   46,
+   63,
+   58,
+   38,
+   16
+  ],
+  "team_desc": [
+   "ギルガルド(Leftovers) +9.0",
+   "アシレーヌ(Focus Sash) +8.8",
+   "ウルガモス(Sitrus Berry) +6.8",
+   "イダイトウ(Choice Scarf) +6.3",
+   "サーフゴー(Air Balloon) +4.9"
+  ],
+  "top_units": [
+   "ブリジュラス(Choice Scarf) +9.6",
+   "ギルガルド(Leftovers) +9.0",
+   "アシレーヌ(Focus Sash) +8.8",
+   "ウルガモス(Sitrus Berry) +6.8",
+   "スコヴィラン(Leftovers) +6.4",
+   "イダイトウ(Choice Scarf) +6.3",
+   "ギルガルド(Focus Sash) +6.2",
+   "ゲッコウガ(Focus Sash) +6.1"
+  ]
+ },
+ {
+  "rank": 18,
+  "mega": "Glimmora-Mega",
+  "set": 59,
+  "mu": 0.4738790621143562,
+  "team_val": 0.6775235980596233,
+  "team": [
+   37,
+   29,
+   17,
+   36,
+   63
+  ],
+  "team_desc": [
+   "ブリジュラス(Air Balloon) +7.8",
+   "ヒスイヌメルゴン(Shuca Berry) +6.8",
+   "ブラッキー(Leftovers) +6.5",
+   "イダイトウ(Life Orb) +4.5",
+   "アシレーヌ(Focus Sash) +4.0"
+  ],
+  "top_units": [
+   "ゲッコウガ(Focus Sash) +10.9",
+   "ブリジュラス(Air Balloon) +7.8",
+   "ドリュウズ(Air Balloon) +7.6",
+   "アーマーガア(Leftovers) +6.8",
+   "ヒスイヌメルゴン(Shuca Berry) +6.8",
+   "ギルガルド(Leftovers) +6.6",
+   "ブラッキー(Leftovers) +6.5",
+   "イダイトウ(Choice Scarf) +6.4"
+  ]
+ },
+ {
+  "rank": 19,
+  "mega": "Scizor-Mega",
+  "set": 105,
+  "mu": 0.48676293622142,
+  "team_val": 0.7129034655295836,
+  "team": [
+   19,
+   20,
+   58,
+   65,
+   73
+  ],
+  "team_desc": [
+   "ブリジュラス(Choice Scarf) +10.4",
+   "ミミッキュ(Scope Lens) +8.8",
+   "ウルガモス(Sitrus Berry) +7.1",
+   "ギルガルド(Focus Sash) +6.9",
+   "カイリュー(Expert Belt) +4.6"
+  ],
+  "top_units": [
+   "ブリジュラス(Choice Scarf) +10.4",
+   "イダイトウ(Life Orb) +9.0",
+   "ミミッキュ(Scope Lens) +8.8",
+   "アシレーヌ(Choice Scarf) +8.6",
+   "ゲッコウガ(Focus Sash) +7.8",
+   "ウルガモス(Sitrus Berry) +7.1",
+   "ギルガルド(Focus Sash) +6.9",
+   "イダイトウ(Mystic Water) +6.5"
+  ]
+ },
+ {
+  "rank": 20,
+  "mega": "Blaziken-Mega",
+  "set": 18,
+  "mu": 0.4491120218579235,
+  "team_val": 0.6443582937218325,
+  "team": [
+   46,
+   3,
+   68,
+   37,
+   20
+  ],
+  "team_desc": [
+   "ギルガルド(Leftovers) +9.3",
+   "ゲッコウガ(Focus Sash) +8.2",
+   "アシレーヌ(Choice Scarf) +6.3",
+   "ブリジュラス(Air Balloon) +6.0",
+   "ミミッキュ(Scope Lens) +5.1"
+  ],
+  "top_units": [
+   "ギルガルド(Leftovers) +9.3",
+   "イダイトウ(Choice Scarf) +8.3",
+   "ゲッコウガ(Focus Sash) +8.2",
+   "ギルガルド(Focus Sash) +7.2",
+   "アシレーヌ(Choice Scarf) +6.3",
+   "イダイトウ(Mystic Water) +6.3",
+   "ブリジュラス(Air Balloon) +6.0",
+   "ヒスイヌメルゴン(Shuca Berry) +5.9"
+  ]
+ }
+]
