@@ -1,0 +1,139 @@
+name: 段階3 メガの点数付け
+
+on:
+  push:
+    branches: [main]
+    paths: ['ai/**', '.github/workflows/stage3.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  PSROOT: ${{ github.workspace }}/ps
+  PEGAME: ${{ github.workspace }}/pebench/target/release/pegame
+
+jobs:
+  # 1. 選出の下調べ：3体の組20通り × 相手206構築 × 2試合（メガ20体 × 4分割）
+  phaseA:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        mega: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        chunk: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: dtolnay/rust-toolchain@stable
+      - run: bash ai/stage3/setup.sh
+      - run: python3 ai/stage3/run3.py A_${{ matrix.mega }}_${{ matrix.chunk }}.jsonl A ${{ matrix.mega }} ${{ matrix.chunk }} 4 2 $((31000 + ${{ matrix.mega }} * 10 + ${{ matrix.chunk }}))
+      - uses: actions/upload-artifact@v4
+        with: { name: "A-${{ matrix.mega }}-${{ matrix.chunk }}", path: "A_*.jsonl" }
+
+  # 2. 相手構築ごとに、見積もり上位3つの組を候補にする
+  pickA:
+    needs: phaseA
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "A-*", path: res, merge-multiple: true }
+      - run: python3 ai/stage3/pick3.py A res pk
+      - uses: actions/upload-artifact@v4
+        with: { name: cand, path: pk }
+
+  # 3. 候補の3つの組を、相手構築ごとに4試合ずつ追加で打つ
+  phaseB:
+    needs: pickA
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        mega: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: dtolnay/rust-toolchain@stable
+      - run: bash ai/stage3/setup.sh
+      - uses: actions/download-artifact@v4
+        with: { name: cand, path: pk }
+      - run: python3 ai/stage3/run3.py B_${{ matrix.mega }}.jsonl B ${{ matrix.mega }} pk/cand_${{ matrix.mega }}.json 4 $((32000 + ${{ matrix.mega }}))
+      - uses: actions/upload-artifact@v4
+        with: { name: "B-${{ matrix.mega }}", path: "B_*.jsonl" }
+
+  # 4. 相手構築ごとに、出す3体を1つに決める
+  pickB:
+    needs: phaseB
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "[AB]-*", path: res, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { name: cand, path: pk }
+      - run: python3 ai/stage3/pick3.py B res pk
+      - uses: actions/upload-artifact@v4
+        with: { name: pick, path: pk }
+
+  # 5. 本番の測定：決めた3体で、相手206構築と6試合ずつ。normal は型を知られていない、bare は型を知られている
+  phaseC:
+    needs: pickB
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        mega: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        mode: [normal, bare]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: dtolnay/rust-toolchain@stable
+      - run: bash ai/stage3/setup.sh
+      - uses: actions/download-artifact@v4
+        with: { name: pick, path: pk }
+      - run: python3 ai/stage3/run3.py C_${{ matrix.mega }}_${{ matrix.mode }}.jsonl C ${{ matrix.mega }} pk/pick_${{ matrix.mega }}.json 6 $(( (${{ matrix.mode == 'bare' && 34000 || 33000 }}) + ${{ matrix.mega }})) ${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "C-${{ matrix.mega }}-${{ matrix.mode }}", path: "C_*.jsonl" }
+
+  # 6. 途中で止まっても、そこまでの結果をリポジトリに保存する
+  collect:
+    needs: [phaseA, pickA, phaseB, pickB, phaseC]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "[ABC]-*", path: res, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { name: pick, path: pk }
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { name: cand, path: pk }
+      - name: 結果をまとめてリポジトリに保存
+        run: |
+          mkdir -p results/picks
+          ls res | wc -l
+          cat res/*.jsonl > results/stage3_raw.jsonl
+          wc -l results/stage3_raw.jsonl
+          cp pk/*.json results/picks/ 2>/dev/null || true
+          python3 ai/stage3/score3.py res pk results/stage3_score.md || echo "点数はまだ出せない"
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add results
+          git commit -m "段階3の結果" || echo "変更なし"
+          git push
